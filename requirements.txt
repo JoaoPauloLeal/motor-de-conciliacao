@@ -1,0 +1,5 @@
+pyarrow>=20,<27
+boto3>=1.37,<2
+psycopg[binary]>=3.2,<4
+pyodbc>=5.2,<6
+pytest>=8,<10

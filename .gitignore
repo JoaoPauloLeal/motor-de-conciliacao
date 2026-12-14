@@ -1,0 +1,16 @@
+node_modules/
+target/
+out/
+dist/
+*.log
+.env*
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+coverage/
+.idea/
+.vscode/
+*.zip
+resultado/
+*.db
